@@ -1,0 +1,330 @@
+
+/* =================================
+   MANGALÔ E FRANCISCO SÁ
+   Identidade visual do projeto
+================================= */
+
+:root {
+  --azul: #142b43;
+  --azul-claro: #294b68;
+  --dourado: #c39b55;
+  --areia: #e9dfcc;
+  --fundo: #f8f5ef;
+  --branco: #ffffff;
+  --texto: #30343a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+}
+
+/* MENU */
+
+.cabecalho {
+  background: var(--azul);
+  color: var(--branco);
+  min-height: 85px;
+  padding: 15px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-bottom: 4px solid var(--dourado);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.marca img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+  background: white;
+  border-radius: 50%;
+  padding: 4px;
+}
+
+#menu {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+#menu a {
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  transition: color 0.3s;
+}
+
+#menu a:hover {
+  color: var(--dourado);
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  color: white;
+  border: 1px solid var(--dourado);
+  padding: 7px 12px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* DESTAQUE PRINCIPAL */
+
+.pagina-destaque {
+  background: linear-gradient(135deg, #142b43, #294b68);
+  color: white;
+  padding: 90px 8%;
+  text-align: center;
+  border-bottom: 7px solid var(--dourado);
+}
+
+.pagina-destaque h1 {
+  max-width: 900px;
+  margin: 15px auto;
+  font-size: clamp(32px, 5vw, 55px);
+  line-height: 1.15;
+}
+
+.pagina-destaque p {
+  max-width: 750px;
+  margin: 15px auto 0;
+  font-size: 18px;
+  color: #e9dfcc;
+}
+
+.etiqueta {
+  color: var(--dourado);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* CONTEÚDO */
+
+.conteudo-pagina {
+  max-width: 1050px;
+  margin: 55px auto;
+  padding: 0 25px;
+}
+
+.historia-bloco {
+  background: white;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-left: 5px solid var(--dourado);
+  box-shadow: 0 5px 20px rgba(20, 43, 67, 0.07);
+  border-radius: 4px;
+}
+
+.historia-bloco h2 {
+  color: var(--azul);
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.historia-bloco p {
+  font-size: 16px;
+}
+
+.historia-bloco ul {
+  padding-left: 25px;
+}
+
+.caixa-informativa {
+  background: var(--areia);
+  padding: 35px;
+  border-radius: 5px;
+  margin: 35px 0;
+  border: 1px solid #d5c5a9;
+}
+
+.caixa-informativa h2 {
+  color: var(--azul);
+  margin-bottom: 12px;
+}
+
+/* CARTÕES E DESTAQUES */
+
+.destaques {
+  max-width: 1100px;
+  margin: 55px auto;
+  padding: 0 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+}
+
+.cartao {
+  background: white;
+  padding: 28px;
+  border-top: 4px solid var(--dourado);
+  box-shadow: 0 5px 20px rgba(20, 43, 67, 0.08);
+  border-radius: 5px;
+}
+
+.cartao h2,
+.cartao h3 {
+  color: var(--azul);
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  color: var(--azul);
+  text-align: center;
+  font-size: 30px;
+  margin: 40px 15px 15px;
+}
+
+.destaque-numero {
+  color: var(--dourado);
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.linha-do-tempo {
+  border-left: 3px solid var(--dourado);
+  margin: 25px 0 25px 12px;
+  padding-left: 25px;
+}
+
+.linha-do-tempo article {
+  margin-bottom: 25px;
+}
+
+.mensagem {
+  text-align: center;
+  padding: 45px 25px;
+  background: var(--areia);
+}
+
+.botao {
+  display: inline-block;
+  background: var(--dourado);
+  color: var(--azul);
+  text-decoration: none;
+  padding: 12px 24px;
+  margin-top: 15px;
+  border-radius: 3px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+}
+
+/* RODAPÉ */
+
+.rodape {
+  background: var(--azul);
+  color: white;
+  padding: 35px 7% 20px;
+  text-align: center;
+  border-top: 5px solid var(--dourado);
+}
+
+.rodape-conteudo {
+  margin-bottom: 18px;
+}
+
+.rodape a {
+  color: var(--dourado);
+  font-weight: bold;
+}
+
+.direitos {
+  color: #d6dce2;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  border-top: 1px solid #496078;
+  padding-top: 15px;
+}
+
+/* ACESSIBILIDADE */
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--dourado);
+  outline-offset: 4px;
+}
+
+/* CELULAR E TABLET */
+
+@media (max-width: 850px) {
+  .cabecalho {
+    padding: 15px 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  #menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px 0;
+  }
+
+  #menu.aberto {
+    display: flex;
+  }
+
+  .pagina-destaque {
+    padding: 65px 6%;
+  }
+
+  .pagina-destaque p {
+    font-size: 16px;
+  }
+
+  .historia-bloco {
+    padding: 23px;
+  }
+}
+
+@media (max-width: 480px) {
+  .marca {
+    font-size: 15px;
+  }
+
+  .marca img {
+    width: 43px;
+    height: 43px;
+  }
+
+  .conteudo-pagina {
+    margin: 30px auto;
+    padding: 0 15px;
+  }
+
+  .historia-bloco h2 {
+    font-size: 21px;
+  }
+}
